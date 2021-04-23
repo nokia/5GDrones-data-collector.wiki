@@ -1,10 +1,5 @@
 # Index
 * [Home][home]
-* [Architecture][architecture]
-* [Configuration][configuration]
-* [How to use][howtouse]
-
-[home]:  
-[architecture]:  
-[configuration]:  
-[howtouse]:  
+* [Architecture](https://github.com/nokia/5GDrones-data-collector/wiki/Architecture)  
+* [Configuration]()
+* [How to use]()
