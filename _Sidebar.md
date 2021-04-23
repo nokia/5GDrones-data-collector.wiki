@@ -4,7 +4,7 @@
 * [Configuration][configuration]
 * [How to use][howtouse]
 
-[home]: 
-[architecture]: 
-[configuration]: 
-[howtouse]: 
+[home]:  
+[architecture]:  
+[configuration]:  
+[howtouse]:  
