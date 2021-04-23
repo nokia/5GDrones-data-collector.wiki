@@ -1,6 +1,6 @@
 # Index
 * [Home][home]
-* [Architecture[architecture]
+* [Architecture][architecture]
 * [Configuration][configuration]
 * [How to use][howtouse]
 
